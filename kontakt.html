@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Kontakt & Anfahrt – Samaya Sport & Wellness Massage, Waldstraße 17/19, 68305 Mannheim. Tel: 0621 718 298 79.">
+    <title>Kontakt & Anfahrt | Samaya Sport & Wellness Massage Mannheim</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Outfit:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header scrolled" id="header">
+        <div class="header-inner">
+            <a href="index.html" class="logo-link">
+                <img src="https://www.massagestudio-mannheim.de/images/samaya-logo.png" alt="Samaya Logo"
+                    class="logo-img">
+            </a>
+            <nav class="nav" id="main-nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="anwendungen.html" class="nav-link">Anwendungen</a></li>
+                    <li><a href="wellness-pakete.html" class="nav-link">Wellness Pakete</a></li>
+                    <li><a href="schmerz-therapie.html" class="nav-link">Schmerz Therapie</a></li>
+                    <li><a href="preisliste.html" class="nav-link">Preisliste</a></li>
+                    <li><a href="team.html" class="nav-link">Unser Team</a></li>
+                    <li><a href="kontakt.html" class="nav-link active">Kontakt</a></li>
+                </ul>
+            </nav>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Menü öffnen">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <section class="page-hero">
+        <div class="container">
+            <span class="eyebrow">Wir freuen uns auf Sie</span>
+            <h1>Kontakt &amp; Anfahrt</h1>
+            <p style="color: var(--text-muted); max-width:600px; margin: 1rem auto 0;">Termine nur nach telefonischer
+                Vereinbarung. Rufen Sie uns an – wir beraten Sie gerne!</p>
+        </div>
+    </section>
+
+    <section class="section" style="background: var(--dark-2);">
+        <div class="container">
+            <div class="kontakt-grid">
+
+                <!-- FORMULAR -->
+                <div data-aos="fade-right">
+                    <h2 style="margin-bottom: 0.5rem;">Nachricht senden</h2>
+                    <p style="margin-bottom: 2rem;">Haben Sie Fragen zu unseren Anwendungen oder möchten Sie einen
+                        Termin anfragen? Wir melden uns schnellstmöglich bei Ihnen.</p>
+                    <form class="kontakt-form" id="contact-form">
+                        <div style="display:grid; grid-template-columns:1fr 1fr; gap:1rem;">
+                            <div class="form-group">
+                                <label for="vorname">Vorname</label>
+                                <input type="text" id="vorname" name="vorname" placeholder="Ihr Vorname" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="nachname">Nachname</label>
+                                <input type="text" id="nachname" name="nachname" placeholder="Ihr Nachname" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">E-Mail Adresse</label>
+                            <input type="email" id="email" name="email" placeholder="ihre@email.de" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="telefon">Telefonnummer</label>
+                            <input type="tel" id="telefon" name="telefon" placeholder="0621 ...">
+                        </div>
+                        <div class="form-group">
+                            <label for="behandlung">Gewünschte Behandlung</label>
+                            <select id="behandlung" name="behandlung">
+                                <option value="">Bitte wählen...</option>
+                                <option>Traditionelle Thai Massage</option>
+                                <option>Hot Stone Massage</option>
+                                <option>Aroma Therapie Massage</option>
+                                <option>Kräuterstempel Massage</option>
+                                <option>Lomi Lomi Massage</option>
+                                <option>Sport Massage</option>
+                                <option>Deep Tissue Massage</option>
+                                <option>Nacken Rücken Ölmassage</option>
+                                <option>Fußreflexzonen Massage</option>
+                                <option>Gesichts Massage</option>
+                                <option>Indische Kopfmassage</option>
+                                <option>Heißwachs Massage</option>
+                                <option>Ohrenkerzen Behandlung</option>
+                                <option>Cellulite Massage</option>
+                                <option>Schmerz Therapie</option>
+                                <option>Wellness Paket</option>
+                                <option>Gutschein</option>
+                                <option>Sonstiges / Beratung</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="nachricht">Ihre Nachricht</label>
+                            <textarea id="nachricht" name="nachricht"
+                                placeholder="Ihre Anfrage, Wunschtermin oder Fragen..."></textarea>
+                        </div>
+                        <div class="form-group" style="display:flex; align-items:flex-start; gap:0.75rem;">
+                            <input type="checkbox" id="datenschutz" name="datenschutz" required
+                                style="width:auto; margin-top:2px; flex-shrink:0;">
+                            <label for="datenschutz"
+                                style="text-transform:none; letter-spacing:0; font-size:0.83rem; color:var(--text-muted); font-weight:400;">
+                                Ich habe die <a href="datenschutz.html"
+                                    style="color:var(--gold);">Datenschutzerklärung</a> gelesen und stimme der
+                                Verarbeitung meiner Daten zu.
+                            </label>
+                        </div>
+                        <button type="submit" class="btn btn-gold"
+                            style="width:100%; justify-content:center; padding:1rem;">
+                            Nachricht senden
+                        </button>
+                    </form>
+                </div>
+
+                <!-- INFO -->
+                <div class="kontakt-info" data-aos="fade-left">
+                    <div class="kontakt-info-item">
+                        <div class="ki-icon">📍</div>
+                        <div>
+                            <h4>Adresse</h4>
+                            <p>Samaya Sport &amp; Wellness Massage<br>
+                                Waldstraße 17/19<br>
+                                68305 Mannheim<br>
+                                (Waldhof-Gartenstadt)</p>
+                            <p style="margin-top:0.5rem; font-size:0.82rem;">Auch erreichbar unter: <a
+                                    href="http://www.thaimassage-mannheim.info" target="_blank"
+                                    style="color:var(--gold);">www.thaimassage-mannheim.info</a></p>
+                        </div>
+                    </div>
+                    <div class="kontakt-info-item">
+                        <div class="ki-icon">🕐</div>
+                        <div>
+                            <h4>Öffnungszeiten</h4>
+                            <table class="hours-table" style="margin:0;">
+                                <tr>
+                                    <td>Montag:</td>
+                                    <td>10:00 – 20:00 Uhr</td>
+                                </tr>
+                                <tr>
+                                    <td>Di – Do:</td>
+                                    <td>10:00 – 19:00 Uhr</td>
+                                </tr>
+                                <tr>
+                                    <td>Freitag:</td>
+                                    <td>10:00 – 20:00 Uhr</td>
+                                </tr>
+                                <tr>
+                                    <td>Samstag:</td>
+                                    <td>10:00 – 16:00 Uhr</td>
+                                </tr>
+                                <tr>
+                                    <td>Sonntag:</td>
+                                    <td>Geschlossen</td>
+                                </tr>
+                            </table>
+                            <p style="margin-top:0.75rem; font-size:0.82rem; color:var(--gold);">⚠️ Termine nur nach
+                                telefonischer Vereinbarung!</p>
+                        </div>
+                    </div>
+                    <div class="kontakt-info-item">
+                        <div class="ki-icon">📞</div>
+                        <div>
+                            <h4>Telefon &amp; E-Mail</h4>
+                            <p>Tel.: <a href="tel:062171829879" style="color: var(--gold);">0621 718 298 79</a></p>
+                            <p>Mobil: <a href="tel:01749592823" style="color: var(--gold);">0174 959 28 23</a></p>
+                            <p><a href="mailto:info@samaya-massagestudio.de"
+                                    style="color:var(--gold);">info@samaya-massagestudio.de</a></p>
+                        </div>
+                    </div>
+                    <div class="kontakt-info-item">
+                        <div class="ki-icon">🚗</div>
+                        <div>
+                            <h4>Parken</h4>
+                            <p>Parkplätze finden Sie <strong style="color:var(--cream)">hinter unserem
+                                    Massagestudio</strong>. Die Einfahrt ist an der Ecke Waldpforte, hinter der
+                                Volksbank.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- KARTE GROSS -->
+            <div class="map-large" style="margin-top: 4rem;" data-aos="fade-up">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2584.3!2d8.4668!3d49.5262!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4797cc7e6b95b66b%3A0x1!2sWaldstra%C3%9Fe+17%2F19%2C+68305+Mannheim!5e0!3m2!1sde!2sde!4v1"
+                    width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+
+            <!-- REGION INFO -->
+            <div style="text-align:center; margin-top: 2rem; padding: 1.5rem; background:var(--dark-3); border-radius:var(--radius); border:1px solid rgba(200,169,110,0.1);"
+                data-aos="fade-up">
+                <p style="font-size: 0.88rem;">
+                    Samaya Sport &amp; Wellness Massagestudio Mannheim Waldhof – Traditionelle Thaimassage Mannheim in
+                    Waldhof-Gartenstadt,<br>
+                    in der Nähe von <strong style="color:var(--cream)">Käfertal, Vogelstang, Sandhofen und
+                        Schönau</strong>.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="https://www.massagestudio-mannheim.de/images/samaya-logo.png" alt="Samaya Logo"
+                        class="footer-logo">
+                    <p>Samaya Sport &amp; Wellness Massage<br>Traditionelle Thai Massage Mannheim</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="anwendungen.html">Anwendungen</a></li>
+                        <li><a href="wellness-pakete.html">Wellness Pakete</a></li>
+                        <li><a href="preisliste.html">Preisliste</a></li>
+                        <li><a href="kontakt.html">Kontakt</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Rechtliches</h4>
+                    <ul>
+                        <li><a href="impressum.html">Impressum</a></li>
+                        <li><a href="datenschutz.html">Datenschutzerklärung</a></li>
+                        <li><a href="nutzungsbedingungen.html">Nutzungsbedingungen</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Kontakt</h4>
+                    <p>Waldstraße 17/19, 68305 Mannheim</p>
+                    <p><a href="tel:062171829879">0621 718 298 79</a></p>
+                    <p><a href="mailto:info@samaya-massagestudio.de">info@samaya-massagestudio.de</a></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Copyright &copy; 2024 Samaya Sport &amp; Wellness Massagestudio Mannheim. Alle Rechte vorbehalten.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

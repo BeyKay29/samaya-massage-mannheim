@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Unser Team bei Samaya Sport & Wellness Massage Mannheim – qualifizierte Massagetherapeuten für Ihr Wohlbefinden.">
+    <title>Unser Team | Samaya Sport & Wellness Massage Mannheim</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Outfit:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+        }
+
+        .team-card {
+            background: var(--dark-3);
+            border: 1px solid rgba(200, 169, 110, 0.12);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            transition: var(--transition);
+        }
+
+        .team-card:hover {
+            border-color: rgba(200, 169, 110, 0.4);
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-gold);
+        }
+
+        .team-card-img {
+            width: 100%;
+            aspect-ratio: 3/4;
+            object-fit: cover;
+            object-position: top;
+            background: var(--dark-4);
+        }
+
+        .team-card-info {
+            padding: 1.5rem;
+        }
+
+        .team-card-info h3 {
+            font-size: 1.3rem;
+            margin-bottom: 0.3rem;
+        }
+
+        .team-card-role {
+            display: block;
+            font-size: 0.82rem;
+            color: var(--gold);
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            font-weight: 500;
+            margin-bottom: 0.75rem;
+        }
+
+        .team-card-info p {
+            font-size: 0.87rem;
+        }
+
+        @media (max-width: 768px) {
+            .team-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 1024px) and (min-width: 769px) {
+            .team-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="header scrolled" id="header">
+        <div class="header-inner">
+            <a href="index.html" class="logo-link">
+                <img src="https://www.massagestudio-mannheim.de/images/samaya-logo.png" alt="Samaya Logo"
+                    class="logo-img">
+            </a>
+            <nav class="nav" id="main-nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="anwendungen.html" class="nav-link">Anwendungen</a></li>
+                    <li><a href="wellness-pakete.html" class="nav-link">Wellness Pakete</a></li>
+                    <li><a href="schmerz-therapie.html" class="nav-link">Schmerz Therapie</a></li>
+                    <li><a href="preisliste.html" class="nav-link">Preisliste</a></li>
+                    <li><a href="team.html" class="nav-link active">Unser Team</a></li>
+                    <li><a href="kontakt.html" class="nav-link">Kontakt</a></li>
+                </ul>
+            </nav>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Menü öffnen">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <section class="page-hero">
+        <div class="container">
+            <span class="eyebrow">Ihre Wohlbefinden-Experten</span>
+            <h1>Unser Team</h1>
+            <p style="color: var(--text-muted); max-width:600px; margin: 1rem auto 0;">Qualifizierte Massagetherapeuten
+                mit Leidenschaft für traditionelle Heilkunst und modernes Wellness.</p>
+        </div>
+    </section>
+
+    <section class="section" style="background: var(--dark-2);">
+        <div class="container">
+            <div class="team-intro" data-aos="fade-up">
+                <p>Lieber Kunde, unser qualifiziertes Samaya Team möchte Sie bei einer Tasse Naturheilkräutertee
+                    umfangreich über unsere Wellness- und Naturheilprodukte informieren und über Ihre weiteren
+                    Behandlungen bestens nach Ihrem Wohlbefinden beraten.</p>
+                <p style="margin-top: 1rem; color: var(--gold); font-style: italic;">Ihr Samaya Team.</p>
+            </div>
+
+            <div class="team-grid">
+                <div class="team-card" data-aos="fade-up">
+                    <img src="https://www.massagestudio-mannheim.de/images/bilder/inhaberin-wassana-weil.jpg"
+                        alt="Wassana Weil – Inhaberin & Massagetherapeutin" class="team-card-img">
+                    <div class="team-card-info">
+                        <h3>Wassana Weil</h3>
+                        <span class="team-card-role">Inhaberin &amp; Massagetherapeutin</span>
+                        <p>Expertin für Traditionelle Thai Massage, Aroma Therapie und Wellness. Wassana bringt tiefes
+                            Wissen aus Thailand in das Samaya Studio.</p>
+                    </div>
+                </div>
+                <div class="team-card" data-aos="fade-up" data-delay="100">
+                    <div class="team-card-img"
+                        style="display:flex; align-items:center; justify-content:center; background: var(--dark-4);">
+                        <img src="https://www.massagestudio-mannheim.de/images/headers/header1.jpg"
+                            alt="Sport- & Wellnesstherapeutin" style="width:100%; height:100%; object-fit:cover;">
+                    </div>
+                    <div class="team-card-info">
+                        <h3>Samaya Team</h3>
+                        <span class="team-card-role">Sport &amp; Wellness Therapeutin</span>
+                        <p>Spezialisierung auf Sport Massage, Deep Tissue und Schmerz Therapie. Zertifiziert in
+                            traditionellen Thai-Massagetechniken.</p>
+                    </div>
+                </div>
+                <div class="team-card" data-aos="fade-up" data-delay="200">
+                    <div class="team-card-img"
+                        style="display:flex; align-items:center; justify-content:center; background: var(--dark-4);">
+                        <img src="https://www.massagestudio-mannheim.de/images/headers/header2.jpg" alt="Sporttherapeut"
+                            style="width:100%; height:100%; object-fit:cover;">
+                    </div>
+                    <div class="team-card-info">
+                        <h3>Samaya Team</h3>
+                        <span class="team-card-role">Sporttherapeut</span>
+                        <p>Ausgebildeter Sporttherapeut mit Schwerpunkt auf Regeneration, Verletzungsprävention und
+                            leistungssteigernder Massage.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TEA BAR -->
+    <section class="section" style="background: var(--dark-3); padding: 4rem 0;">
+        <div class="container">
+            <div style="text-align: center; max-width: 700px; margin: 0 auto;" data-aos="fade-up">
+                <span class="eyebrow">Samaya Willkommensritual</span>
+                <h2>Mit einer Tasse Kräutertee</h2>
+                <p style="margin-top: 1rem;">Jeder Besuch bei Samaya beginnt mit einer Tasse unseres hausgemachten
+                    Naturheilkräutertees. In dieser Zeit beraten wir Sie persönlich über die für Sie passenden
+                    Behandlungen und Naturheilprodukte.</p>
+                <div style="margin-top: 2.5rem; display: flex; gap: 1.5rem; justify-content: center; flex-wrap: wrap;">
+                    <a href="kontakt.html" class="btn btn-gold">Beratungstermin anfragen</a>
+                    <a href="anwendungen.html" class="btn btn-outline">Alle Behandlungen ansehen</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="https://www.massagestudio-mannheim.de/images/samaya-logo.png" alt="Samaya Logo"
+                        class="footer-logo">
+                    <p>Samaya Sport &amp; Wellness Massage<br>Traditionelle Thai Massage Mannheim</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="anwendungen.html">Anwendungen</a></li>
+                        <li><a href="team.html">Unser Team</a></li>
+                        <li><a href="kontakt.html">Kontakt</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Rechtliches</h4>
+                    <ul>
+                        <li><a href="impressum.html">Impressum</a></li>
+                        <li><a href="datenschutz.html">Datenschutzerklärung</a></li>
+                        <li><a href="nutzungsbedingungen.html">Nutzungsbedingungen</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Kontakt</h4>
+                    <p>Waldstraße 17/19, 68305 Mannheim</p>
+                    <p><a href="tel:062171829879">0621 718 298 79</a></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Copyright &copy; 2024 Samaya Sport &amp; Wellness Massagestudio Mannheim. Alle Rechte vorbehalten.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
